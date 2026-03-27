@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">CashiMovil</string>
+    <string name="error_unknown">Lo sentimos intente de nuevo</string>
+    <string name="titulo_login">¡Hola, Bienvenido!</string>
+    <string name="subtitulo_login">Por favor, ingresa tus datos para iniciar sesión</string>
+    <string name="email">Correo electrónico</string>
+    <string name="enter_password">Contraseña</string>
+    <string name="texto_btn_ingresar">Iniciar sesión</string>
+    <string name="bienvenido">¡Hola, Bienvenido!</string>
+    <string name="validando_datos">Validando datos…</string>
+    <string name="email_placeholder">john@example.com</string>
+    <string name="placeholder_contrasena">Escribe tu contraseña</string>
+    <string name="pago_1_semana">Hola, esperamos estés teniendo un gran día, te recordamos que tu próximo pago vence en 1 semana, muchas gracias por utilizar Cashimovil</string>
+    <string name="pago_manana">Hola, esperamos estés teniendo un gran día, te recordamos que tu próximo pago vence en mañana, evita el bloqueo de tu dispositivo pagando a tiempo, gracias por utilizar Cashimovil</string>
+    <string name="pago_una_hora">Alerta, el plazo para tu pago vence en una hr no pierdas el acceso a tu dispositivo pagando a tiempo, gracias por utilizar Cashimovil</string>
+    <string name="celular_bloqueado">Upss, tu celular lamentablemente ha sido bloqueado por pago tardío, reactívalo  pagando en el siguiente enlace:</string>
+    <string name="avisos_de_pago_cashimovil">Avisos de pago CashiMovil</string>
+    <string name="aviso_pago_notificacion">Aviso de pago</string>
+    <string name="deuda_total">Deuda total: %1$s</string>
+    <string name="verifica_internet">Por favor, verifica tu conexión a internet.</string>
+    <string name="error_unexpected">Ocurrió un error inesperado, inténtalo de nuevo más tarde.</string>
+    <string name="para_desbloquear">Para continuar utilizando tu dispositivo, realiza tus pagos vencidos.</string>
+    <string name="pagos_tiempo_y_forma">Has pagado tus plazos en tiempo y forma durante el último mes</string>
+    <string name="pagos_completados">🎉 ¡Felicidades! Has completado todos tus pagos y tu crédito ha sido liquidado. ¡Gracias por confiar en nosotros!</string>
+    <string name="dispositivo_bloqueado">Tu dispositivo está bloqueado</string>
+    <string name="sigue_asi">¡Sigue así!</string>
+    <string name="mi_credito">Mi crédito</string>
+    <string name="panel">Panel</string>
+    <string name="mi_credito_title">Mi crédito</string>
+    <string name="password_create">Crear contraseña</string>
+    <string name="forgot_password">¿Olvidaste tu contraseña?</string>
+    <string name="pagos_completados_title">🎉 ¡Felicidades! Tu crédito ha sido liquidado.</string>
+    <string name="pagos_completados_subtitle">Gracias por tu confianza. A partir de ahora, las restricciones del dispositivo han sido eliminadas.</string>
+
+    <string name="restricciones_eliminadas">Las restricciones de uso han sido removidas.</string>
+    <string name="recomendacion_respaldo">Antes de restablecer, te recomendamos respaldar tu información como fotos, contactos, mensajes, etc.</string>
+    <string name="aviso_reset_menu">Para eliminar la aplicación por completo, restablece el dispositivo a estado de fábrica desde el menú de ajustes.</string>
+
+    <string name="btn_abrir_menu_restablecimiento">Abrir ajustes</string>
+    <string name="btn_restablecer_fabrica_ahora">Restablecer de fábrica ahora</string>
+
+    <string name="confirm_reset_title">¿Restablecer de fábrica?</string>
+    <string name="confirm_reset_desc">Se borrarán todas las apps y datos del dispositivo. Esta acción no se puede deshacer.</string>
+
+    <string name="snack_no_se_pudo_abrir_reset">No se pudo abrir el menú de restablecimiento. Ábrelo manualmente desde Ajustes &gt; Sistema.</string>
+
+    <string name="version_label">Cashimovil v%1$s</string>
+    <string name="confirmar">Confirmar</string>
+    <string name="cancelar">Cancelar</string>
+
+</resources>

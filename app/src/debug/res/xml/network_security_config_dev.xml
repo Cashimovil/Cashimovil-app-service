@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <!-- Permitir tráfico HTTP para una IP específica -->
+        <domain includeSubdomains="true">172.22.160.1</domain>
+    </domain-config>
+</network-security-config>
